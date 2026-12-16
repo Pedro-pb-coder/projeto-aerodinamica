@@ -1,0 +1,26 @@
+name: Mensagem / Decisão
+description: Registro de uma decisão tomada, nota de contexto ou comunicação que precisa ficar rastreada.
+title: "[Mensagem] "
+labels: []
+body:
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Contexto
+      description: O que motivou esta mensagem ou decisão.
+    validations:
+      required: true
+  - type: textarea
+    id: decisao
+    attributes:
+      label: Decisão tomada (se houver)
+      description: O que foi decidido e por quem.
+    validations:
+      required: false
+  - type: textarea
+    id: arquivo-destino
+    attributes:
+      label: Arquivo onde a decisão deve ficar registrada
+      description: Decisões que precisam ser lidas no futuro viram arquivo em docs/ -- linke aqui. A issue pode ser fechada depois, com link para esse arquivo.
+    validations:
+      required: false
