@@ -1,0 +1,31 @@
+name: Reunião
+description: Pauta ou ata de uma reunião (orientação, banca, coautores).
+title: "[Reunião] "
+labels: []
+body:
+  - type: input
+    id: data
+    attributes:
+      label: Data
+      placeholder: "AAAA-MM-DD"
+    validations:
+      required: true
+  - type: textarea
+    id: participantes
+    attributes:
+      label: Participantes
+    validations:
+      required: false
+  - type: textarea
+    id: pauta
+    attributes:
+      label: Pauta / pontos discutidos
+    validations:
+      required: true
+  - type: textarea
+    id: encaminhamentos
+    attributes:
+      label: Encaminhamentos
+      description: Próximos passos combinados -- cada um deve virar uma issue de Tarefa própria, linkada aqui.
+    validations:
+      required: false
